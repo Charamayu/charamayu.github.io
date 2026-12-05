@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 2,
+  "cities": [
+    {
+      "id": "city.luminara_reef",
+      "storeSlots": [
+        {
+          "id": "slot.luminara.01",
+          "x": 0.195,
+          "y": 0.16
+        },
+        {
+          "id": "slot.luminara.02",
+          "x": 0.115,
+          "y": 0.33
+        },
+        {
+          "id": "slot.luminara.03",
+          "x": 0.649,
+          "y": 0.349
+        },
+        {
+          "id": "slot.luminara.04",
+          "x": 0.704,
+          "y": 0.486
+        },
+        {
+          "id": "slot.luminara.05",
+          "x": 0.147,
+          "y": 0.648
+        },
+        {
+          "id": "slot.luminara.06",
+          "x": 0.525,
+          "y": 0.876
+        },
+        {
+          "id": "slot.luminara.07",
+          "x": 0.83,
+          "y": 0.852
+        },
+        {
+          "id": "slot.luminara.08",
+          "x": 0.255,
+          "y": 0.9
+        }
+      ],
+      "stores": [
+        {
+          "id": "store.luminara.pearl_maison",
+          "name": "Pearl Maison",
+          "nameJa": "パール・メゾン",
+          "type": "luxury_department_store",
+          "tier": "Luxury",
+          "premiumStore": true,
+          "description": "上質な贈り物や特別な日の商品が集まる、Luminara Reefを代表する百貨店。",
+          "icon": "assets/Map/icons/stores/luminara/pearl_maison.webp",
+          "maxDonutVarieties": 13,
+          "weeklyUnitCapacity": 1333,
+          "brandImageAffinities": {
+            "brand_image.premium": 96,
+            "brand_image.refined": 92,
+            "brand_image.high_quality": 88,
+            "brand_image.gift_worthy": 94,
+            "brand_image.special": 86
+          },
+          "cepAffinities": {
+            "cep.city_style": 70,
+            "cep.suitable_gift": 96,
+            "cep.better_today": 84,
+            "cep.celebration_memory": 88,
+            "cep.signal_good_taste": 72
+          },
+          "latentPerception": {
+            "newness": 55,
+            "uniqueness": 82,
+            "premium": 96,
+            "relevancy": 48
+          },
+          "operations": {
+            "traffic": 56,
+            "conversionPower": 62,
+            "purchaseFrequency": 38,
+            "basketSize": 90,
+            "priceTolerance": 96,
+            "promotionSensitivity": 18,
+            "distributionReach": 35,
+            "visibility": 76,
+            "trialPower": 52,
+            "repeatPurchasePower": 48,
+            "brandImageTransferPower": 96,
+            "cepActivationPower": 88,
+            "innovationAcceptance": 62,
+            "exclusivity": 88,
+            "listingDifficulty": 94,
+            "listingCost": 96,
+            "retailerMargin": 78,
+            "stockCapacity": 42,
+            "stockoutRisk": 34,
+            "stability": 96,
+            "targetFit": 72,
+            "massReach": 24,
+            "prestigePower": 98
+          },
+          "minimumPlayerVarieties": 8,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.glow_boutique",
+          "name": "Glow Boutique",
+          "nameJa": "グロウ・ブティック",
+          "type": "premium_boutique",
+          "tier": "Premium",
+          "premiumStore": true,
+          "description": "デザインと世界観を重視する、感度の高いセッピィ向けのプレミアム専門店。",
+          "icon": "assets/Map/icons/stores/luminara/glow_boutique.webp",
+          "maxDonutVarieties": 9,
+          "weeklyUnitCapacity": 970,
+          "brandImageAffinities": {
+            "brand_image.stylish": 96,
+            "brand_image.trendy": 90,
+            "brand_image.premium": 78,
+            "brand_image.self_expressive": 86
+          },
+          "cepAffinities": {
+            "cep.photo_memory": 86,
+            "cep.social_flavor_trial": 88,
+            "cep.new_or_limited_flavor": 84,
+            "cep.city_style": 92,
+            "cep.personal_color_choice": 86,
+            "cep.signal_good_taste": 90,
+            "cep.show_personal_style": 88
+          },
+          "latentPerception": {
+            "newness": 84,
+            "uniqueness": 88,
+            "premium": 82,
+            "relevancy": 50
+          },
+          "operations": {
+            "traffic": 38,
+            "conversionPower": 58,
+            "purchaseFrequency": 34,
+            "basketSize": 72,
+            "priceTolerance": 86,
+            "promotionSensitivity": 28,
+            "distributionReach": 24,
+            "visibility": 86,
+            "trialPower": 72,
+            "repeatPurchasePower": 42,
+            "brandImageTransferPower": 94,
+            "cepActivationPower": 82,
+            "innovationAcceptance": 90,
+            "exclusivity": 86,
+            "listingDifficulty": 84,
+            "listingCost": 80,
+            "retailerMargin": 72,
+            "stockCapacity": 32,
+            "stockoutRisk": 48,
+            "stability": 90,
+            "targetFit": 84,
+            "massReach": 20,
+            "prestigePower": 86
+          },
+          "minimumPlayerVarieties": 6,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.coral_pop",
+          "name": "Coral Pop",
+          "nameJa": "コーラル・ポップ",
+          "type": "pop_up",
+          "tier": "Trend",
+          "premiumStore": false,
+          "description": "新作、限定品、コラボが短い周期で入れ替わる発見型ポップアップストア。",
+          "icon": "assets/Map/icons/stores/luminara/trendarium.webp",
+          "maxDonutVarieties": 7,
+          "weeklyUnitCapacity": 849,
+          "brandImageAffinities": {
+            "brand_image.trendy": 96,
+            "brand_image.popular": 94,
+            "brand_image.free_and_adventurous": 92,
+            "brand_image.surprising": 88,
+            "brand_image.playful": 84
+          },
+          "cepAffinities": {
+            "cep.new_or_limited_flavor": 98,
+            "cep.social_flavor_trial": 94,
+            "cep.unfamiliar_flavor": 86
+          },
+          "latentPerception": {
+            "newness": 98,
+            "uniqueness": 94,
+            "premium": 52,
+            "relevancy": 48
+          },
+          "operations": {
+            "traffic": 60,
+            "conversionPower": 64,
+            "purchaseFrequency": 30,
+            "basketSize": 48,
+            "priceTolerance": 62,
+            "promotionSensitivity": 56,
+            "distributionReach": 34,
+            "visibility": 98,
+            "trialPower": 98,
+            "repeatPurchasePower": 22,
+            "brandImageTransferPower": 82,
+            "cepActivationPower": 88,
+            "innovationAcceptance": 98,
+            "exclusivity": 78,
+            "listingDifficulty": 58,
+            "listingCost": 62,
+            "retailerMargin": 58,
+            "stockCapacity": 34,
+            "stockoutRisk": 72,
+            "stability": 16,
+            "targetFit": 70,
+            "massReach": 40,
+            "prestigePower": 54
+          },
+          "minimumPlayerVarieties": 5,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.moon_jelly_salon",
+          "name": "Moon Jelly Salon",
+          "nameJa": "ムーン・ジェリー・サロン",
+          "type": "premium_cafe",
+          "tier": "Premium",
+          "premiumStore": true,
+          "description": "静かな時間、会話、自分へのご褒美に選ばれる幻想的な高級カフェサロン。",
+          "icon": "assets/Map/icons/stores/luminara/lumi_gift_house.webp",
+          "maxDonutVarieties": 9,
+          "weeklyUnitCapacity": 970,
+          "brandImageAffinities": {
+            "brand_image.refined": 88,
+            "brand_image.comforting": 94,
+            "brand_image.premium": 82,
+            "brand_image.polished": 86
+          },
+          "cepAffinities": {
+            "cep.between_tasks_break": 74,
+            "cep.earned_reward": 86,
+            "cep.better_today": 82,
+            "cep.indulgent_richness": 80,
+            "cep.end_of_day_selfcare": 88,
+            "cep.signal_good_taste": 72
+          },
+          "latentPerception": {
+            "newness": 56,
+            "uniqueness": 82,
+            "premium": 86,
+            "relevancy": 54
+          },
+          "operations": {
+            "traffic": 36,
+            "conversionPower": 60,
+            "purchaseFrequency": 42,
+            "basketSize": 84,
+            "priceTolerance": 88,
+            "promotionSensitivity": 22,
+            "distributionReach": 24,
+            "visibility": 70,
+            "trialPower": 50,
+            "repeatPurchasePower": 62,
+            "brandImageTransferPower": 94,
+            "cepActivationPower": 96,
+            "innovationAcceptance": 58,
+            "exclusivity": 82,
+            "listingDifficulty": 82,
+            "listingCost": 84,
+            "retailerMargin": 76,
+            "stockCapacity": 28,
+            "stockoutRisk": 36,
+            "stability": 92,
+            "targetFit": 78,
+            "massReach": 18,
+            "prestigePower": 90
+          },
+          "minimumPlayerVarieties": 6,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.lumi_gift_house",
+          "name": "Lumi Gift House",
+          "nameJa": "ルミ・ギフト・ハウス",
+          "type": "gift_specialty",
+          "tier": "Specialty",
+          "premiumStore": false,
+          "description": "手土産、祝い、季節イベントのためのパッケージと限定品を扱うギフト専門店。",
+          "icon": "assets/Map/icons/stores/luminara/moon_jelly_salon.webp",
+          "maxDonutVarieties": 11,
+          "weeklyUnitCapacity": 1091,
+          "mapScale": 0.82,
+          "mapAnchorY": 0.76,
+          "brandImageAffinities": {
+            "brand_image.gift_worthy": 98,
+            "brand_image.refined": 84,
+            "brand_image.special": 92,
+            "brand_image.cute": 72,
+            "brand_image.carefully_made": 80
+          },
+          "cepAffinities": {
+            "cep.suitable_gift": 96,
+            "cep.child_achievement": 72,
+            "cep.family_and_friends_share": 84,
+            "cep.celebration_memory": 94
+          },
+          "latentPerception": {
+            "newness": 58,
+            "uniqueness": 84,
+            "premium": 82,
+            "relevancy": 52
+          },
+          "operations": {
+            "traffic": 44,
+            "conversionPower": 68,
+            "purchaseFrequency": 28,
+            "basketSize": 88,
+            "priceTolerance": 86,
+            "promotionSensitivity": 30,
+            "distributionReach": 28,
+            "visibility": 78,
+            "trialPower": 54,
+            "repeatPurchasePower": 34,
+            "brandImageTransferPower": 86,
+            "cepActivationPower": 98,
+            "innovationAcceptance": 60,
+            "exclusivity": 78,
+            "listingDifficulty": 76,
+            "listingCost": 72,
+            "retailerMargin": 74,
+            "stockCapacity": 34,
+            "stockoutRisk": 40,
+            "stability": 82,
+            "targetFit": 80,
+            "massReach": 24,
+            "prestigePower": 84
+          },
+          "minimumPlayerVarieties": 7,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.royal_arcade",
+          "name": "Royal Arcade",
+          "nameJa": "ロイヤル・アーケード",
+          "type": "luxury_mall",
+          "tier": "Luxury",
+          "premiumStore": true,
+          "description": "高級ブランドが集まり、比較しながら休日の買い物を楽しめる大型アーケード。",
+          "icon": "assets/Map/icons/stores/luminara/royal_arcade.webp",
+          "maxDonutVarieties": 17,
+          "weeklyUnitCapacity": 2121,
+          "brandImageAffinities": {
+            "brand_image.premium": 96,
+            "brand_image.refined": 88,
+            "brand_image.polished": 90,
+            "brand_image.popular": 76,
+            "brand_image.trustworthy": 74
+          },
+          "cepAffinities": {
+            "cep.city_style": 86,
+            "cep.suitable_gift": 86,
+            "cep.better_today": 88,
+            "cep.standard_product_choice": 68,
+            "cep.signal_good_taste": 88
+          },
+          "latentPerception": {
+            "newness": 60,
+            "uniqueness": 68,
+            "premium": 96,
+            "relevancy": 58
+          },
+          "operations": {
+            "traffic": 82,
+            "conversionPower": 64,
+            "purchaseFrequency": 46,
+            "basketSize": 92,
+            "priceTolerance": 96,
+            "promotionSensitivity": 20,
+            "distributionReach": 54,
+            "visibility": 88,
+            "trialPower": 58,
+            "repeatPurchasePower": 54,
+            "brandImageTransferPower": 94,
+            "cepActivationPower": 86,
+            "innovationAcceptance": 66,
+            "exclusivity": 84,
+            "listingDifficulty": 96,
+            "listingCost": 98,
+            "retailerMargin": 82,
+            "stockCapacity": 58,
+            "stockoutRisk": 28,
+            "stability": 98,
+            "targetFit": 78,
+            "massReach": 40,
+            "prestigePower": 98
+          },
+          "minimumPlayerVarieties": 10,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.trendarium",
+          "name": "Trendarium",
+          "nameJa": "トレンダリウム",
+          "type": "trend_specialty",
+          "tier": "Trend",
+          "premiumStore": false,
+          "description": "新興ブランドや話題の商品を発見できる、Luminara Reefのトレンド専門店。",
+          "icon": "assets/Map/icons/stores/luminara/coral_pop.webp",
+          "maxDonutVarieties": 9,
+          "weeklyUnitCapacity": 1091,
+          "brandImageAffinities": {
+            "brand_image.trendy": 98,
+            "brand_image.free_and_adventurous": 94,
+            "brand_image.creative": 90,
+            "brand_image.youthful": 86,
+            "brand_image.popular": 92
+          },
+          "cepAffinities": {
+            "cep.photo_memory": 86,
+            "cep.social_flavor_trial": 98,
+            "cep.new_or_limited_flavor": 96,
+            "cep.unfamiliar_flavor": 94,
+            "cep.conversation_starter": 82
+          },
+          "latentPerception": {
+            "newness": 98,
+            "uniqueness": 94,
+            "premium": 58,
+            "relevancy": 54
+          },
+          "operations": {
+            "traffic": 58,
+            "conversionPower": 62,
+            "purchaseFrequency": 38,
+            "basketSize": 56,
+            "priceTolerance": 68,
+            "promotionSensitivity": 46,
+            "distributionReach": 36,
+            "visibility": 90,
+            "trialPower": 98,
+            "repeatPurchasePower": 44,
+            "brandImageTransferPower": 88,
+            "cepActivationPower": 88,
+            "innovationAcceptance": 98,
+            "exclusivity": 74,
+            "listingDifficulty": 68,
+            "listingCost": 66,
+            "retailerMargin": 62,
+            "stockCapacity": 38,
+            "stockoutRisk": 62,
+            "stability": 58,
+            "targetFit": 78,
+            "massReach": 38,
+            "prestigePower": 62
+          },
+          "minimumPlayerVarieties": 6,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.luminara.bubble_shop",
+          "name": "Bubble Shop",
+          "nameJa": "バブル・ショップ",
+          "type": "convenience",
+          "tier": "Convenience",
+          "premiumStore": false,
+          "description": "Bubble ShopチェーンのLuminara Reef店。移動中にも立ち寄りやすく、すぐ食べたいドーナツを扱う小型店。",
+          "icon": "assets/Map/icons/stores/marea/bubble_stop.webp",
+          "chainId": "chain.bubble_shop",
+          "maxDonutVarieties": 8,
+          "weeklyUnitCapacity": 2500,
+          "brandImageAffinities": {
+            "brand_image.youthful": 62
+          },
+          "cepAffinities": {
+            "cep.morning_current_bite": 82,
+            "cep.return_route_hunger": 96,
+            "cep.long_current_energy": 76,
+            "cep.between_tasks_break": 72,
+            "cep.current_friendly_carry": 90,
+            "cep.clean_to_eat": 84,
+            "cep.current_change_reset": 86
+          },
+          "latentPerception": {
+            "newness": 52,
+            "uniqueness": 24,
+            "premium": 22,
+            "relevancy": 98
+          },
+          "operations": {
+            "traffic": 80,
+            "conversionPower": 88,
+            "purchaseFrequency": 94,
+            "basketSize": 28,
+            "priceTolerance": 52,
+            "promotionSensitivity": 56,
+            "distributionReach": 78,
+            "visibility": 90,
+            "trialPower": 84,
+            "repeatPurchasePower": 76,
+            "brandImageTransferPower": 58,
+            "cepActivationPower": 90,
+            "innovationAcceptance": 64,
+            "exclusivity": 12,
+            "listingDifficulty": 48,
+            "listingCost": 42,
+            "retailerMargin": 62,
+            "stockCapacity": 46,
+            "stockoutRisk": 58,
+            "stability": 76,
+            "targetFit": 72,
+            "massReach": 78,
+            "prestigePower": 18
+          },
+          "minimumPlayerVarieties": 3,
+          "minimumPlayerUnits": 100
+        }
+      ]
+    },
+    {
+      "id": "city.marea_cove",
+      "storeSlots": [
+        {
+          "id": "slot.marea.01",
+          "x": 0.807,
+          "y": 0.191
+        },
+        {
+          "id": "slot.marea.02",
+          "x": 0.467,
+          "y": 0.281
+        },
+        {
+          "id": "slot.marea.03",
+          "x": 0.265,
+          "y": 0.395
+        },
+        {
+          "id": "slot.marea.04",
+          "x": 0.931,
+          "y": 0.319
+        },
+        {
+          "id": "slot.marea.05",
+          "x": 0.899,
+          "y": 0.515
+        },
+        {
+          "id": "slot.marea.06",
+          "x": 0.476,
+          "y": 0.818
+        }
+      ],
+      "brandStoreSlots": [
+        {
+          "id": "brand-slot.marea.01",
+          "x": 0.337,
+          "y": 0.505
+        },
+        {
+          "id": "brand-slot.marea.02",
+          "x": 0.382,
+          "y": 0.474
+        },
+        {
+          "id": "brand-slot.marea.03",
+          "x": 0.431,
+          "y": 0.452
+        },
+        {
+          "id": "brand-slot.marea.04",
+          "x": 0.499,
+          "y": 0.44
+        },
+        {
+          "id": "brand-slot.marea.05",
+          "x": 0.556,
+          "y": 0.452
+        },
+        {
+          "id": "brand-slot.marea.06",
+          "x": 0.604,
+          "y": 0.478
+        },
+        {
+          "id": "brand-slot.marea.07",
+          "x": 0.647,
+          "y": 0.515
+        }
+      ],
+      "stores": [
+        {
+          "id": "store.marea.shellmart",
+          "name": "ShellMart",
+          "nameJa": "シェルマート",
+          "type": "mass_supermarket",
+          "tier": "Mass",
+          "premiumStore": false,
+          "description": "家族の日常購買を支え、定番商品を広く届けるMarea Cove最大級のスーパー。",
+          "icon": "assets/Map/icons/stores/marea/shellmart.webp",
+          "maxDonutVarieties": 21,
+          "weeklyUnitCapacity": 3783,
+          "brandImageAffinities": {
+            "brand_image.everyday": 96,
+            "brand_image.safe_for_family": 92,
+            "brand_image.affordable": 88,
+            "brand_image.familiar": 90
+          },
+          "cepAffinities": {
+            "cep.morning_current_bite": 80,
+            "cep.family_and_friends_share": 94,
+            "cep.standard_product_choice": 96,
+            "cep.within_shell_budget": 90
+          },
+          "latentPerception": {
+            "newness": 28,
+            "uniqueness": 16,
+            "premium": 12,
+            "relevancy": 98
+          },
+          "operations": {
+            "traffic": 98,
+            "conversionPower": 82,
+            "purchaseFrequency": 96,
+            "basketSize": 74,
+            "priceTolerance": 28,
+            "promotionSensitivity": 90,
+            "distributionReach": 98,
+            "visibility": 82,
+            "trialPower": 84,
+            "repeatPurchasePower": 92,
+            "brandImageTransferPower": 64,
+            "cepActivationPower": 82,
+            "innovationAcceptance": 42,
+            "exclusivity": 8,
+            "listingDifficulty": 58,
+            "listingCost": 54,
+            "retailerMargin": 48,
+            "stockCapacity": 94,
+            "stockoutRisk": 24,
+            "stability": 90,
+            "targetFit": 84,
+            "massReach": 98,
+            "prestigePower": 10
+          },
+          "minimumPlayerVarieties": 12,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.marea.bubble_stop",
+          "name": "Bubble Shop",
+          "nameJa": "バブル・ショップ",
+          "type": "convenience",
+          "tier": "Convenience",
+          "premiumStore": false,
+          "description": "移動導線のそばで、すぐ食べたい軽食や予定外の一品に出会える小型店。",
+          "icon": "assets/Map/icons/stores/marea/bubble_stop.webp",
+          "chainId": "chain.bubble_shop",
+          "mapAnchorY": 0.58,
+          "maxDonutVarieties": 8,
+          "weeklyUnitCapacity": 2500,
+          "brandImageAffinities": {
+            "brand_image.youthful": 62
+          },
+          "cepAffinities": {
+            "cep.morning_current_bite": 82,
+            "cep.return_route_hunger": 96,
+            "cep.long_current_energy": 76,
+            "cep.between_tasks_break": 72,
+            "cep.current_friendly_carry": 90,
+            "cep.clean_to_eat": 84,
+            "cep.current_change_reset": 86
+          },
+          "latentPerception": {
+            "newness": 52,
+            "uniqueness": 24,
+            "premium": 22,
+            "relevancy": 98
+          },
+          "operations": {
+            "traffic": 86,
+            "conversionPower": 90,
+            "purchaseFrequency": 98,
+            "basketSize": 28,
+            "priceTolerance": 52,
+            "promotionSensitivity": 56,
+            "distributionReach": 86,
+            "visibility": 96,
+            "trialPower": 84,
+            "repeatPurchasePower": 76,
+            "brandImageTransferPower": 58,
+            "cepActivationPower": 90,
+            "innovationAcceptance": 64,
+            "exclusivity": 12,
+            "listingDifficulty": 48,
+            "listingCost": 42,
+            "retailerMargin": 62,
+            "stockCapacity": 46,
+            "stockoutRisk": 58,
+            "stability": 76,
+            "targetFit": 72,
+            "massReach": 84,
+            "prestigePower": 18
+          },
+          "minimumPlayerVarieties": 3,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.marea.coral_bakery",
+          "name": "Coral Bakery",
+          "nameJa": "コーラル・ベーカリー",
+          "type": "local_bakery",
+          "tier": "Specialty",
+          "premiumStore": false,
+          "description": "焼きたての香りと手作り感で、地域の日常に根づくベーカリー。",
+          "icon": "assets/Map/icons/stores/marea/coral_bakery.webp",
+          "maxDonutVarieties": 9,
+          "weeklyUnitCapacity": 1351,
+          "brandImageAffinities": {
+            "brand_image.carefully_made": 94,
+            "brand_image.warmhearted": 88,
+            "brand_image.comforting": 90,
+            "brand_image.natural": 82,
+            "brand_image.high_quality": 78
+          },
+          "cepAffinities": {
+            "cep.morning_current_bite": 80,
+            "cep.between_tasks_break": 78,
+            "cep.distinctive_texture": 84,
+            "cep.ingredient_origin": 72,
+            "cep.carefully_made_for_family": 88,
+            "cep.natural_flavor": 82
+          },
+          "latentPerception": {
+            "newness": 38,
+            "uniqueness": 62,
+            "premium": 56,
+            "relevancy": 84
+          },
+          "operations": {
+            "traffic": 58,
+            "conversionPower": 76,
+            "purchaseFrequency": 78,
+            "basketSize": 52,
+            "priceTolerance": 62,
+            "promotionSensitivity": 42,
+            "distributionReach": 48,
+            "visibility": 74,
+            "trialPower": 58,
+            "repeatPurchasePower": 90,
+            "brandImageTransferPower": 92,
+            "cepActivationPower": 94,
+            "innovationAcceptance": 50,
+            "exclusivity": 46,
+            "listingDifficulty": 56,
+            "listingCost": 44,
+            "retailerMargin": 58,
+            "stockCapacity": 44,
+            "stockoutRisk": 46,
+            "stability": 84,
+            "targetFit": 80,
+            "massReach": 48,
+            "prestigePower": 56
+          },
+          "minimumPlayerVarieties": 6,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.marea.current_depot",
+          "name": "Current Depot",
+          "nameJa": "カレント・デポ",
+          "type": "discount_retailer",
+          "tier": "Discount",
+          "premiumStore": false,
+          "description": "低価格と大容量で、家族や集まりのまとめ買いに強いディスカウント店。",
+          "icon": "assets/Map/icons/stores/marea/current_depot.webp",
+          "maxDonutVarieties": 13,
+          "weeklyUnitCapacity": 2433,
+          "brandImageAffinities": {
+            "brand_image.affordable": 98,
+            "brand_image.everyday": 88
+          },
+          "cepAffinities": {
+            "cep.family_and_friends_share": 90,
+            "cep.within_shell_budget": 98,
+            "cep.standard_product_choice": 84
+          },
+          "latentPerception": {
+            "newness": 16,
+            "uniqueness": 12,
+            "premium": 6,
+            "relevancy": 88
+          },
+          "operations": {
+            "traffic": 84,
+            "conversionPower": 82,
+            "purchaseFrequency": 76,
+            "basketSize": 94,
+            "priceTolerance": 12,
+            "promotionSensitivity": 98,
+            "distributionReach": 84,
+            "visibility": 72,
+            "trialPower": 76,
+            "repeatPurchasePower": 80,
+            "brandImageTransferPower": 48,
+            "cepActivationPower": 78,
+            "innovationAcceptance": 24,
+            "exclusivity": 4,
+            "listingDifficulty": 42,
+            "listingCost": 38,
+            "retailerMargin": 30,
+            "stockCapacity": 98,
+            "stockoutRisk": 18,
+            "stability": 78,
+            "targetFit": 72,
+            "massReach": 94,
+            "prestigePower": 4
+          },
+          "minimumPlayerVarieties": 8,
+          "minimumPlayerUnits": 100
+        },
+        {
+          "id": "store.marea.tide_delivery_hub",
+          "name": "Tide Delivery Hub",
+          "nameJa": "タイド・デリバリー・ハブ",
+          "type": "digital_delivery",
+          "tier": "Delivery",
+          "premiumStore": false,
+          "description": "オンライン注文と宅配で、セッピィたちの各家庭へドーナツを届ける物流拠点。",
+          "icon": "assets/Map/icons/stores/marea/tide_delivery_hub.webp",
+          "maxDonutVarieties": 16,
+          "weeklyUnitCapacity": 811,
+          "brandImageAffinities": {
+            "brand_image.modern_wellness": 62
+          },
+          "cepAffinities": {
+            "cep.family_and_friends_share": 78,
+            "cep.current_friendly_carry": 96,
+            "cep.clean_to_eat": 80
+          },
+          "latentPerception": {
+            "newness": 58,
+            "uniqueness": 28,
+            "premium": 24,
+            "relevancy": 96
+          },
+          "operations": {
+            "traffic": 72,
+            "conversionPower": 88,
+            "purchaseFrequency": 84,
+            "basketSize": 68,
+            "priceTolerance": 52,
+            "promotionSensitivity": 64,
+            "distributionReach": 90,
+            "visibility": 28,
+            "trialPower": 58,
+            "repeatPurchasePower": 82,
+            "brandImageTransferPower": 48,
+            "cepActivationPower": 84,
+            "innovationAcceptance": 82,
+            "exclusivity": 18,
+            "listingDifficulty": 54,
+            "listingCost": 58,
+            "retailerMargin": 68,
+            "stockCapacity": 88,
+            "stockoutRisk": 44,
+            "stability": 80,
+            "targetFit": 70,
+            "massReach": 82,
+            "prestigePower": 22
+          },
+          "minimumPlayerVarieties": 10,
+          "minimumPlayerUnits": 100
+        }
+      ]
+    }
+  ],
+  "turnover": {
+    "standardLifetimeWeeks": {
+      "min": 10,
+      "max": 240
+    },
+    "premiumLifetimeWeeks": {
+      "min": 100,
+      "max": 240
+    },
+    "popUpLifetimeWeeks": {
+      "min": 10,
+      "max": 60
+    }
+  },
+  "cepCatalogVersion": "confirmed_50_2026_10_10",
+  "brandImageCatalogVersion": "confirmed_40_2026_10_11"
+}

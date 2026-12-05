@@ -1,0 +1,4009 @@
+{
+  "schemaVersion": 1,
+  "brands": [
+    {
+      "id": "competitor.nami",
+      "name": "NAMI",
+      "size": "large",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.affordable",
+        "brand_image.familiar",
+        "brand_image.consistent"
+      ],
+      "backgroundColor": 4278746763,
+      "textColor": 4294967295,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.morning_current_bite",
+            "subCepId": "cep.within_shell_budget",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 90,
+            "id": "competitor.nami.1",
+            "brandId": "competitor.nami",
+            "name": "あさのまる"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.return_route_hunger",
+            "subCepId": "cep.consistent_quality",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "brown",
+            "icingColorId": "none",
+            "price": 120,
+            "id": "competitor.nami.2",
+            "brandId": "competitor.nami",
+            "name": "おかえりチョコ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.between_tasks_break",
+            "subCepId": "cep.cold_current_comfort",
+            "shapeId": "twist",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.nami.3",
+            "brandId": "competitor.nami",
+            "name": "ひと息キャラメル"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.young_cepi_delight",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "white",
+            "price": 80,
+            "id": "competitor.nami.4",
+            "brandId": "competitor.nami",
+            "name": "こつぶホワイト"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.family_and_friends_share",
+            "subCepId": "cep.tiny_cute_treat",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150,
+            "id": "competitor.nami.5",
+            "brandId": "competitor.nami",
+            "name": "ふたりのベリー"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.standard_product_choice",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110,
+            "id": "competitor.nami.6",
+            "brandId": "competitor.nami",
+            "name": "ふわ塩リング"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.after_meal_chilled_treat",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160,
+            "id": "competitor.nami.7",
+            "brandId": "competitor.nami",
+            "name": "ひんやりチーズ"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.return_route_hunger",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "twist",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130,
+            "id": "competitor.nami.8",
+            "brandId": "competitor.nami",
+            "name": "よりみち抹茶"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.standard_product_choice",
+            "subCepId": "cep.within_shell_budget",
+            "shapeId": "light_fragment",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 100,
+            "id": "competitor.nami.9",
+            "brandId": "competitor.nami",
+            "name": "あさのひかり"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.nami.reserve_20261019_1",
+            "brandId": "competitor.nami",
+            "name": "ひやっとレモン輪",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.within_shell_budget",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.nami.reserve_20261019_2",
+            "brandId": "competitor.nami",
+            "name": "あったかコーン輪",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.return_route_hunger",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.nami.reserve_20261019_3",
+            "brandId": "competitor.nami",
+            "name": "ぽけっとプレーン",
+            "cepId": "cep.clean_to_eat",
+            "subCepId": "cep.current_friendly_carry",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 100
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "wave",
+      "logoFrameId": "capsule",
+      "logoLetteringId": "bold",
+      "reading": "ナミ",
+      "positioning": "毎日の定番を、手ごろに。朝・帰り道・家族の小腹を広く受け止める。"
+    },
+    {
+      "id": "competitor.coral_pop",
+      "name": "CORAL POP",
+      "size": "large",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.colorful",
+        "brand_image.playful",
+        "brand_image.fun"
+      ],
+      "backgroundColor": 4294938520,
+      "textColor": 4280296241,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.choose_together",
+            "subCepId": "cep.photo_memory",
+            "shapeId": "ring",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "none",
+            "icingColorId": "pink",
+            "price": 150,
+            "id": "competitor.coral_pop.1",
+            "brandId": "competitor.coral_pop",
+            "name": "珊瑚のパーティ"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.photo_memory",
+            "subCepId": "cep.personal_color_choice",
+            "shapeId": "light_fragment",
+            "flavorId": "citrus",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "blue",
+            "chocolateColorId": "none",
+            "icingColorId": "yellow",
+            "price": 170,
+            "id": "competitor.coral_pop.2",
+            "brandId": "competitor.coral_pop",
+            "name": "レモンほし"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.earned_reward",
+            "subCepId": "cep.young_cepi_delight",
+            "shapeId": "filled",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "pink",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 180,
+            "id": "competitor.coral_pop.3",
+            "brandId": "competitor.coral_pop",
+            "name": "きらきらココア"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.conversation_starter",
+            "subCepId": "cep.unfamiliar_flavor",
+            "shapeId": "twist",
+            "flavorId": "caramel",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "yellow",
+            "chocolateColorId": "blue",
+            "icingColorId": "none",
+            "price": 160,
+            "id": "competitor.coral_pop.4",
+            "brandId": "competitor.coral_pop",
+            "name": "わくわくツイスト"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.tiny_cute_treat",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "mini",
+            "flavorId": "sea_salt",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "purple",
+            "chocolateColorId": "none",
+            "icingColorId": "blue",
+            "price": 150,
+            "id": "competitor.coral_pop.5",
+            "brandId": "competitor.coral_pop",
+            "name": "こつぶアクア"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.after_meal_chilled_treat",
+            "shapeId": "filled",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "purple",
+            "price": 180,
+            "id": "competitor.coral_pop.6",
+            "brandId": "competitor.coral_pop",
+            "name": "ぷるベリー"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.choose_together",
+            "subCepId": "cep.shared_experience",
+            "shapeId": "ring",
+            "flavorId": "cheese",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "green",
+            "chocolateColorId": "none",
+            "icingColorId": "white",
+            "price": 150,
+            "id": "competitor.coral_pop.7",
+            "brandId": "competitor.coral_pop",
+            "name": "チーズまつり"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.child_achievement",
+            "subCepId": "cep.photo_memory",
+            "shapeId": "light_fragment",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "pink",
+            "icingColorId": "none",
+            "price": 180,
+            "id": "competitor.coral_pop.8",
+            "brandId": "competitor.coral_pop",
+            "name": "ひかりのごほうび"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.coral_pop.reserve_20261019_1",
+            "brandId": "competitor.coral_pop",
+            "name": "なかよし虹ツイスト",
+            "cepId": "cep.family_and_friends_share",
+            "subCepId": "cep.choose_together",
+            "shapeId": "twist",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.coral_pop.reserve_20261019_2",
+            "brandId": "competitor.coral_pop",
+            "name": "ひんやりレモンパレット",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.personal_color_choice",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 180
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.coral_pop.reserve_20261019_3",
+            "brandId": "competitor.coral_pop",
+            "name": "ぽかぽかココアパーティ",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.shared_experience",
+            "shapeId": "mini",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "coral",
+      "logoFrameId": "rounded",
+      "logoLetteringId": "bold",
+      "reading": "コーラルポップ",
+      "positioning": "みんなで楽しく選べる、色と遊び心のドーナツ。"
+    },
+    {
+      "id": "competitor.nagi",
+      "name": "NAGI",
+      "size": "large",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.light",
+        "brand_image.natural",
+        "brand_image.ingredient_conscious"
+      ],
+      "backgroundColor": 4291948007,
+      "textColor": 4281822043,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.morning_current_bite",
+            "subCepId": "cep.gentle_sweetness",
+            "shapeId": "filled",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120,
+            "id": "competitor.nagi.1",
+            "brandId": "competitor.nagi",
+            "name": "朝凪おから"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.light_after_swim",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "fluffy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.nagi.2",
+            "brandId": "competitor.nagi",
+            "name": "泳ぎあとシトラス"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.natural_flavor",
+            "subCepId": "cep.gentle_sweetness",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "seaweed",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.nagi.3",
+            "brandId": "competitor.nagi",
+            "name": "海藻もち輪"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.between_tasks_break",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "twist",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160,
+            "id": "competitor.nagi.4",
+            "brandId": "competitor.nagi",
+            "name": "緑のひと息"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.enjoy_without_overeating",
+            "shapeId": "mini",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 100,
+            "id": "competitor.nagi.5",
+            "brandId": "competitor.nagi",
+            "name": "こつぶしお"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.gentle_sweetness",
+            "subCepId": "cep.carefully_made_for_family",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130,
+            "id": "competitor.nagi.6",
+            "brandId": "competitor.nagi",
+            "name": "やさしい米輪"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.natural_flavor",
+            "subCepId": "cep.after_meal_chilled_treat",
+            "shapeId": "filled",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170,
+            "id": "competitor.nagi.7",
+            "brandId": "competitor.nagi",
+            "name": "自然派ベリー"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.enjoy_without_overeating",
+            "subCepId": "cep.small_after_meal",
+            "shapeId": "mini",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110,
+            "id": "competitor.nagi.8",
+            "brandId": "competitor.nagi",
+            "name": "ひと口抹茶"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.nutritious_food",
+            "subCepId": "cep.enjoy_without_overeating",
+            "shapeId": "light_fragment",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130,
+            "id": "competitor.nagi.9",
+            "brandId": "competitor.nagi",
+            "name": "おからのやさしい星"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.nagi.reserve_20261019_1",
+            "brandId": "competitor.nagi",
+            "name": "朝露シトラスおから",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.nagi.reserve_20261019_2",
+            "brandId": "competitor.nagi",
+            "name": "ほっとコーン米輪",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.nutritious_food",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.nagi.reserve_20261019_3",
+            "brandId": "competitor.nagi",
+            "name": "おからひとくち日和",
+            "cepId": "cep.enjoy_without_overeating",
+            "subCepId": "cep.gentle_sweetness",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "kelp",
+      "logoFrameId": "square",
+      "logoLetteringId": "classic",
+      "reading": "ナギ",
+      "positioning": "気負わず選べる自然・軽やかさ。健康志向を普段使いの価格で。"
+    },
+    {
+      "id": "competitor.perla",
+      "name": "PERLA",
+      "initialImageStrengths": {
+        "brand_image.premium": 0.8,
+        "brand_image.gift_worthy": 0.8,
+        "brand_image.high_quality": 0.75
+      },
+      "size": "large",
+      "premium": true,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": true,
+      "imageIds": [
+        "brand_image.premium",
+        "brand_image.gift_worthy",
+        "brand_image.high_quality"
+      ],
+      "backgroundColor": 4280761193,
+      "textColor": 4294957191,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.better_today",
+            "subCepId": "cep.suitable_gift",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 380,
+            "id": "competitor.perla.1",
+            "brandId": "competitor.perla",
+            "name": "真珠の輪"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.rich_flavor",
+            "subCepId": "cep.indulgent_richness",
+            "shapeId": "filled",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "brown",
+            "icingColorId": "none",
+            "price": 460,
+            "id": "competitor.perla.2",
+            "brandId": "competitor.perla",
+            "name": "深海ショコラ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.celebration_memory",
+            "subCepId": "cep.signal_good_taste",
+            "shapeId": "light_fragment",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "pink",
+            "icingColorId": "none",
+            "price": 530,
+            "id": "competitor.perla.3",
+            "brandId": "competitor.perla",
+            "name": "祝宴のひかり"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.earned_reward",
+            "subCepId": "cep.rich_flavor",
+            "shapeId": "twist",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 420,
+            "id": "competitor.perla.4",
+            "brandId": "competitor.perla",
+            "name": "金色の余韻"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.after_meal_chilled_treat",
+            "subCepId": "cep.better_today",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "white",
+            "price": 440,
+            "id": "competitor.perla.5",
+            "brandId": "competitor.perla",
+            "name": "月白チーズ"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.better_today",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "ring",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "green",
+            "icingColorId": "none",
+            "price": 390,
+            "id": "competitor.perla.6",
+            "brandId": "competitor.perla",
+            "name": "翡翠リング"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.suitable_gift",
+            "subCepId": "cep.tiny_cute_treat",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing",
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "pink",
+            "price": 360,
+            "id": "competitor.perla.7",
+            "brandId": "competitor.perla",
+            "name": "珊瑚の贈りもの"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.photo_memory",
+            "subCepId": "cep.celebration_memory",
+            "shapeId": "light_fragment",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "crispy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "yellow",
+            "price": 490,
+            "id": "competitor.perla.8",
+            "brandId": "competitor.perla",
+            "name": "シトラス宝石"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.perla.reserve_20261019_1",
+            "brandId": "competitor.perla",
+            "name": "真珠の祝菓ショコラ",
+            "cepId": "cep.suitable_gift",
+            "subCepId": "cep.celebration_memory",
+            "shapeId": "filled",
+            "flavorId": "chocolate",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 480
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.perla.reserve_20261019_2",
+            "brandId": "competitor.perla",
+            "name": "真珠の涼菓",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.better_today",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 460
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.perla.reserve_20261019_3",
+            "brandId": "competitor.perla",
+            "name": "琥珀の冬灯",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.indulgent_richness",
+            "shapeId": "ring",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 440
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "shell",
+      "logoFrameId": "beveled",
+      "logoLetteringId": "classic",
+      "reading": "ペルラ",
+      "positioning": "晴れの日と手土産を担う、広い品ぞろえの上質ブランド。"
+    },
+    {
+      "id": "competitor.tide_go",
+      "name": "TIDE GO",
+      "size": "medium",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.everyday",
+        "brand_image.light",
+        "brand_image.affordable"
+      ],
+      "backgroundColor": 4289322213,
+      "textColor": 4280761193,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.current_friendly_carry",
+            "subCepId": "cep.clean_to_eat",
+            "shapeId": "twist",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 100,
+            "id": "competitor.tide_go.1",
+            "brandId": "competitor.tide_go",
+            "name": "潮路プレーン"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.long_current_energy",
+            "subCepId": "cep.current_friendly_carry",
+            "shapeId": "twist",
+            "flavorId": "cheese",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.tide_go.2",
+            "brandId": "competitor.tide_go",
+            "name": "旅するチーズ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.current_change_reset",
+            "subCepId": "cep.small_after_meal",
+            "shapeId": "mini",
+            "flavorId": "citrus",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 100,
+            "id": "competitor.tide_go.3",
+            "brandId": "competitor.tide_go",
+            "name": "乗換シトラス"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.return_route_hunger",
+            "subCepId": "cep.long_current_energy",
+            "shapeId": "filled",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150,
+            "id": "competitor.tide_go.4",
+            "brandId": "competitor.tide_go",
+            "name": "コーンの寄り道"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.clean_to_eat",
+            "shapeId": "light_fragment",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110,
+            "id": "competitor.tide_go.5",
+            "brandId": "competitor.tide_go",
+            "name": "旅するスター"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.tide_go.reserve_20261019_1",
+            "brandId": "competitor.tide_go",
+            "name": "潮まちひとくち塩輪",
+            "cepId": "cep.clean_to_eat",
+            "subCepId": "cep.current_friendly_carry",
+            "shapeId": "mini",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.tide_go.reserve_20261019_2",
+            "brandId": "competitor.tide_go",
+            "name": "朝旅コーン",
+            "cepId": "cep.morning_current_bite",
+            "subCepId": "cep.long_current_energy",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.tide_go.reserve_20261019_3",
+            "brandId": "competitor.tide_go",
+            "name": "波待ちクールシトラス",
+            "cepId": "cep.current_change_reset",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130
+          },
+          "seasons": [
+            "warm"
+          ]
+        }
+      ],
+      "logoMotifId": "anchor",
+      "logoFrameId": "beveled",
+      "logoLetteringId": "bold",
+      "reading": "タイドゴー",
+      "positioning": "移動途中に、手早く・持ち歩きやすく。甘い味も食事寄りも。"
+    },
+    {
+      "id": "competitor.mochiwa",
+      "name": "MOCHIWA",
+      "size": "medium",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.fun",
+        "brand_image.friendly",
+        "brand_image.playful"
+      ],
+      "backgroundColor": 4293897594,
+      "textColor": 4280296241,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.distinctive_texture",
+            "subCepId": "cep.cold_current_comfort",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.mochiwa.1",
+            "brandId": "competitor.mochiwa",
+            "name": "もち輪プレーン"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.distinctive_texture",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "twist",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "green",
+            "icingColorId": "none",
+            "price": 160,
+            "id": "competitor.mochiwa.2",
+            "brandId": "competitor.mochiwa",
+            "name": "もちもち抹茶"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.distinctive_texture",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150,
+            "id": "competitor.mochiwa.3",
+            "brandId": "competitor.mochiwa",
+            "name": "こつぶベリー餅輪"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.unfamiliar_flavor",
+            "subCepId": "cep.distinctive_texture",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170,
+            "id": "competitor.mochiwa.4",
+            "brandId": "competitor.mochiwa",
+            "name": "塩もちチーズ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.mochiwa.reserve_20261019_1",
+            "brandId": "competitor.mochiwa",
+            "name": "もち輪しろ蜜",
+            "cepId": "cep.gentle_sweetness",
+            "subCepId": "cep.distinctive_texture",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.mochiwa.reserve_20261019_2",
+            "brandId": "competitor.mochiwa",
+            "name": "ひやもちシトラス",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.unfamiliar_flavor",
+            "shapeId": "mini",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.mochiwa.reserve_20261019_3",
+            "brandId": "competitor.mochiwa",
+            "name": "ぽかもちココア",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.between_tasks_break",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "bubbles",
+      "logoFrameId": "capsule",
+      "logoLetteringId": "soft",
+      "reading": "モチワ",
+      "positioning": "米粉ともちもちを軸に、食感を選ぶ楽しさ。"
+    },
+    {
+      "id": "competitor.mizu_melt",
+      "name": "MIZU MELT",
+      "size": "medium",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.light",
+        "brand_image.gentle",
+        "brand_image.surprising"
+      ],
+      "backgroundColor": 4292465137,
+      "textColor": 4282930587,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.after_meal_chilled_treat",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "blue",
+            "price": 180,
+            "id": "competitor.mizu_melt.1",
+            "brandId": "competitor.mizu_melt",
+            "name": "ぷるチーズアクア"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.after_meal_chilled_treat",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "filled",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "purple",
+            "price": 190,
+            "id": "competitor.mizu_melt.2",
+            "brandId": "competitor.mizu_melt",
+            "name": "ベリーの水玉"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.light_after_swim",
+            "subCepId": "cep.small_after_meal",
+            "shapeId": "mini",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "yellow",
+            "price": 140,
+            "id": "competitor.mizu_melt.3",
+            "brandId": "competitor.mizu_melt",
+            "name": "レモンこつぶ"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.distinctive_texture",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating",
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "blue",
+            "icingColorId": "none",
+            "price": 170,
+            "id": "competitor.mizu_melt.4",
+            "brandId": "competitor.mizu_melt",
+            "name": "海塩クールリング"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.mizu_melt.reserve_20261019_1",
+            "brandId": "competitor.mizu_melt",
+            "name": "水面のシトラスゼリー",
+            "cepId": "cep.light_after_swim",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 180
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.mizu_melt.reserve_20261019_2",
+            "brandId": "competitor.mizu_melt",
+            "name": "こつぶ白しずく",
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.gentle_sweetness",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.mizu_melt.reserve_20261019_3",
+            "brandId": "competitor.mizu_melt",
+            "name": "湯けむりチーズしずく",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.unfamiliar_flavor",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 190
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "jellyfish",
+      "logoFrameId": "rounded",
+      "logoLetteringId": "soft",
+      "reading": "ミズメルト",
+      "positioning": "ひんやり、ぷるぷる。食後と泳いだあとを涼しく。"
+    },
+    {
+      "id": "competitor.yorumi",
+      "name": "YORUMI",
+      "size": "medium",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.comforting",
+        "brand_image.warmhearted",
+        "brand_image.gentle"
+      ],
+      "backgroundColor": 4284960392,
+      "textColor": 4294967295,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.end_of_day_selfcare",
+            "subCepId": "cep.cold_current_comfort",
+            "shapeId": "ring",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160,
+            "id": "competitor.yorumi.1",
+            "brandId": "competitor.yorumi",
+            "name": "おつかれキャラメル"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.between_tasks_break",
+            "subCepId": "cep.end_of_day_selfcare",
+            "shapeId": "filled",
+            "flavorId": "matcha",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 180,
+            "id": "competitor.yorumi.2",
+            "brandId": "competitor.yorumi",
+            "name": "月あかり抹茶"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.between_tasks_break",
+            "shapeId": "twist",
+            "flavorId": "sea_salt",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.yorumi.3",
+            "brandId": "competitor.yorumi",
+            "name": "なごみ海塩"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.end_of_day_selfcare",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "white",
+            "price": 120,
+            "id": "competitor.yorumi.4",
+            "brandId": "competitor.yorumi",
+            "name": "ひと口おやすみ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.stress_release",
+            "subCepId": "cep.nostalgic_flavor_comfort",
+            "shapeId": "light_fragment",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170,
+            "id": "competitor.yorumi.5",
+            "brandId": "competitor.yorumi",
+            "name": "ほしあかりキャラメル"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.yorumi.reserve_20261019_1",
+            "brandId": "competitor.yorumi",
+            "name": "おやすみショコラ輪",
+            "cepId": "cep.end_of_day_selfcare",
+            "subCepId": "cep.indulgent_richness",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 180
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.yorumi.reserve_20261019_2",
+            "brandId": "competitor.yorumi",
+            "name": "ひと息ひんやり抹茶",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.between_tasks_break",
+            "shapeId": "mini",
+            "flavorId": "matcha",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.yorumi.reserve_20261019_3",
+            "brandId": "competitor.yorumi",
+            "name": "なつかしシュガーの月",
+            "cepId": "cep.nostalgic_flavor_comfort",
+            "subCepId": "cep.gentle_sweetness",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "moon",
+      "logoFrameId": "capsule",
+      "logoLetteringId": "soft",
+      "reading": "ヨルミ",
+      "positioning": "一日の終わりに温かく、ほっとする休憩。"
+    },
+    {
+      "id": "competitor.lume",
+      "name": "LUME",
+      "size": "medium",
+      "premium": true,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.stylish",
+        "brand_image.polished",
+        "brand_image.self_expressive"
+      ],
+      "backgroundColor": 4280296241,
+      "textColor": 4292465137,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.city_style",
+            "subCepId": "cep.signal_good_taste",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "white",
+            "price": 360,
+            "id": "competitor.lume.1",
+            "brandId": "competitor.lume",
+            "name": "モノクロリング"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.personal_color_choice",
+            "subCepId": "cep.show_personal_style",
+            "shapeId": "twist",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating",
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "blue",
+            "icingColorId": "none",
+            "price": 390,
+            "id": "competitor.lume.2",
+            "brandId": "competitor.lume",
+            "name": "ブルーライン"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.signal_good_taste",
+            "subCepId": "cep.photo_memory",
+            "shapeId": "light_fragment",
+            "flavorId": "citrus",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "green",
+            "price": 430,
+            "id": "competitor.lume.3",
+            "brandId": "competitor.lume",
+            "name": "ライムライト"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.city_style",
+            "subCepId": "cep.better_today",
+            "shapeId": "filled",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 380,
+            "id": "competitor.lume.4",
+            "brandId": "competitor.lume",
+            "name": "ベリーベール"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.lume.reserve_20261019_1",
+            "brandId": "competitor.lume",
+            "name": "シトラス・シルエット",
+            "cepId": "cep.city_style",
+            "subCepId": "cep.signal_good_taste",
+            "shapeId": "twist",
+            "flavorId": "citrus",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 400
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.lume.reserve_20261019_2",
+            "brandId": "competitor.lume",
+            "name": "アイス・モノクローム",
+            "cepId": "cep.personal_color_choice",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 420
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.lume.reserve_20261019_3",
+            "brandId": "competitor.lume",
+            "name": "アンバー・ナイト",
+            "cepId": "cep.show_personal_style",
+            "subCepId": "cep.end_of_day_selfcare",
+            "shapeId": "filled",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 430
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "light",
+      "logoFrameId": "square",
+      "logoLetteringId": "classic",
+      "reading": "ルーメ",
+      "positioning": "都会の装いとして選ぶ、色を絞ったデザイン。"
+    },
+    {
+      "id": "competitor.kogane",
+      "name": "KOGANE",
+      "size": "medium",
+      "premium": true,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.carefully_made",
+        "brand_image.high_quality",
+        "brand_image.ingredient_conscious"
+      ],
+      "backgroundColor": 4280296241,
+      "textColor": 4293897594,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.better_today",
+            "subCepId": "cep.rich_flavor",
+            "shapeId": "ring",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 380,
+            "id": "competitor.kogane.1",
+            "brandId": "competitor.kogane",
+            "name": "琥珀キャラメル"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.natural_flavor",
+            "subCepId": "cep.better_today",
+            "shapeId": "twist",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 340,
+            "id": "competitor.kogane.2",
+            "brandId": "competitor.kogane",
+            "name": "抹茶の余白"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.natural_flavor",
+            "subCepId": "cep.carefully_made_for_family",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 320,
+            "id": "competitor.kogane.3",
+            "brandId": "competitor.kogane",
+            "name": "海塩米粉"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.suitable_gift",
+            "subCepId": "cep.small_after_meal",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 300,
+            "id": "competitor.kogane.4",
+            "brandId": "competitor.kogane",
+            "name": "白チョコこつぶ"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.kogane.reserve_20261019_1",
+            "brandId": "competitor.kogane",
+            "name": "米粉しおの朝仕立て",
+            "cepId": "cep.ingredient_origin",
+            "subCepId": "cep.morning_current_bite",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 320
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.kogane.reserve_20261019_2",
+            "brandId": "competitor.kogane",
+            "name": "涼抹茶のひと口",
+            "cepId": "cep.after_meal_chilled_treat",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "mini",
+            "flavorId": "matcha",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 340
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.kogane.reserve_20261019_3",
+            "brandId": "competitor.kogane",
+            "name": "あたたかな琥珀仕立て",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.better_today",
+            "shapeId": "filled",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 400
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "fish",
+      "logoFrameId": "beveled",
+      "logoLetteringId": "classic",
+      "reading": "コガネ",
+      "positioning": "飾りを抑え、味と丁寧さを見せる素材派。"
+    },
+    {
+      "id": "competitor.cheer_fin",
+      "name": "CHEER FIN",
+      "size": "medium",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.cute",
+        "brand_image.safe_for_family",
+        "brand_image.friendly"
+      ],
+      "backgroundColor": 4294292421,
+      "textColor": 4280296241,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.young_cepi_delight",
+            "subCepId": "cep.tiny_cute_treat",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "yellow",
+            "chocolateColorId": "pink",
+            "icingColorId": "none",
+            "price": 120,
+            "id": "competitor.cheer_fin.1",
+            "brandId": "competitor.cheer_fin",
+            "name": "チアベリー"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.child_achievement",
+            "subCepId": "cep.photo_memory",
+            "shapeId": "light_fragment",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "pink",
+            "chocolateColorId": "none",
+            "icingColorId": "yellow",
+            "price": 160,
+            "id": "competitor.cheer_fin.2",
+            "brandId": "competitor.cheer_fin",
+            "name": "がんばりほし"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.family_and_friends_share",
+            "subCepId": "cep.young_cepi_delight",
+            "shapeId": "mini",
+            "flavorId": "cheese",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 130,
+            "id": "competitor.cheer_fin.3",
+            "brandId": "competitor.cheer_fin",
+            "name": "なかよしチーズ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.carefully_made_for_family",
+            "subCepId": "cep.consistent_quality",
+            "shapeId": "ring",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.cheer_fin.4",
+            "brandId": "competitor.cheer_fin",
+            "name": "おうちキャラメル"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.cheer_fin.reserve_20261019_1",
+            "brandId": "competitor.cheer_fin",
+            "name": "おひさまコーンの輪",
+            "cepId": "cep.carefully_made_for_family",
+            "subCepId": "cep.morning_current_bite",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.cheer_fin.reserve_20261019_2",
+            "brandId": "competitor.cheer_fin",
+            "name": "がんばりミニココア",
+            "cepId": "cep.child_achievement",
+            "subCepId": "cep.young_cepi_delight",
+            "shapeId": "mini",
+            "flavorId": "chocolate",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.cheer_fin.reserve_20261019_3",
+            "brandId": "competitor.cheer_fin",
+            "name": "なかよしひえひえベリー",
+            "cepId": "cep.family_and_friends_share",
+            "subCepId": "cep.warm_water_refresh",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "warm"
+          ]
+        }
+      ],
+      "logoMotifId": "heart",
+      "logoFrameId": "rounded",
+      "logoLetteringId": "soft",
+      "reading": "チアフィン",
+      "positioning": "幼いCepiの喜びと頑張りを、かわいく応援。"
+    },
+    {
+      "id": "competitor.shio_club",
+      "name": "SHIO CLUB",
+      "size": "medium",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef",
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.creative",
+        "brand_image.fun",
+        "brand_image.surprising"
+      ],
+      "backgroundColor": 4280761193,
+      "textColor": 4292406941,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.unfamiliar_flavor",
+            "subCepId": "cep.long_current_energy",
+            "shapeId": "twist",
+            "flavorId": "curry",
+            "temperatureId": "hot",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 180,
+            "id": "competitor.shio_club.1",
+            "brandId": "competitor.shio_club",
+            "name": "カレーの渦"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.rich_flavor",
+            "subCepId": "cep.choose_together",
+            "shapeId": "ring",
+            "flavorId": "cheese",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "coarse_salt",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 170,
+            "id": "competitor.shio_club.2",
+            "brandId": "competitor.shio_club",
+            "name": "チーズソルト輪"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.choose_together",
+            "subCepId": "cep.unfamiliar_flavor",
+            "shapeId": "filled",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160,
+            "id": "competitor.shio_club.3",
+            "brandId": "competitor.shio_club",
+            "name": "コーンパーティ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.rich_flavor",
+            "subCepId": "cep.conversation_starter",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "brown",
+            "icingColorId": "none",
+            "price": 190,
+            "id": "competitor.shio_club.4",
+            "brandId": "competitor.shio_club",
+            "name": "甘塩ショコラ"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.shio_club.reserve_20261019_1",
+            "brandId": "competitor.shio_club",
+            "name": "潮風カリカリカレー",
+            "cepId": "cep.long_current_energy",
+            "subCepId": "cep.rich_flavor",
+            "shapeId": "twist",
+            "flavorId": "curry",
+            "temperatureId": "hot",
+            "textureId": "crispy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 190
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.shio_club.reserve_20261019_2",
+            "brandId": "competitor.shio_club",
+            "name": "ひんやり甘塩シトラス",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.unfamiliar_flavor",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 180
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.shio_club.reserve_20261019_3",
+            "brandId": "competitor.shio_club",
+            "name": "みんなのコーンひとくち",
+            "cepId": "cep.family_and_friends_share",
+            "subCepId": "cep.conversation_starter",
+            "shapeId": "mini",
+            "flavorId": "corn_soup",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "anchor",
+      "logoFrameId": "square",
+      "logoLetteringId": "bold",
+      "reading": "シオクラブ",
+      "positioning": "甘いだけではない、塩と食事寄りの味を仲間と。"
+    },
+    {
+      "id": "competitor.luma_dot",
+      "name": "LUMA DOT",
+      "size": "small",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.colorful",
+        "brand_image.cute",
+        "brand_image.stylish"
+      ],
+      "backgroundColor": 4294967295,
+      "textColor": 4282930587,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.photo_memory",
+            "subCepId": "cep.personal_color_choice",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "purple",
+            "chocolateColorId": "none",
+            "icingColorId": "blue",
+            "price": 170,
+            "id": "competitor.luma_dot.1",
+            "brandId": "competitor.luma_dot",
+            "name": "ルマブルー"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.tiny_cute_treat",
+            "subCepId": "cep.photo_memory",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "blue",
+            "chocolateColorId": "none",
+            "icingColorId": "purple",
+            "price": 150,
+            "id": "competitor.luma_dot.2",
+            "brandId": "competitor.luma_dot",
+            "name": "パープルドット"
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.luma_dot.reserve_20261019_1",
+            "brandId": "competitor.luma_dot",
+            "name": "シトラス・ドット",
+            "cepId": "cep.personal_color_choice",
+            "subCepId": "cep.photo_memory",
+            "shapeId": "mini",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit",
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "blue",
+            "price": 170
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.luma_dot.reserve_20261019_2",
+            "brandId": "competitor.luma_dot",
+            "name": "ルマ・ココアライン",
+            "cepId": "cep.city_style",
+            "subCepId": "cep.between_tasks_break",
+            "shapeId": "twist",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "purple",
+            "price": 180
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.luma_dot.reserve_20261019_3",
+            "brandId": "competitor.luma_dot",
+            "name": "ベリー・フレンド",
+            "cepId": "cep.choose_together",
+            "subCepId": "cep.tiny_cute_treat",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "bubbles",
+      "logoFrameId": "beveled",
+      "logoLetteringId": "bold",
+      "reading": "ルマドット",
+      "positioning": "Luminaraで写真に残したくなる、青と紫の小さな店。"
+    },
+    {
+      "id": "competitor.pearl_note",
+      "name": "PEARL NOTE",
+      "size": "small",
+      "premium": true,
+      "cities": [
+        "city.luminara_reef"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.refined",
+        "brand_image.gift_worthy",
+        "brand_image.polished"
+      ],
+      "backgroundColor": 4292465137,
+      "textColor": 4280761193,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.suitable_gift",
+            "subCepId": "cep.signal_good_taste",
+            "shapeId": "mini",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 320,
+            "id": "competitor.pearl_note.1",
+            "brandId": "competitor.pearl_note",
+            "name": "白い便り"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.better_today",
+            "subCepId": "cep.suitable_gift",
+            "shapeId": "ring",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 380,
+            "id": "competitor.pearl_note.2",
+            "brandId": "competitor.pearl_note",
+            "name": "緑の余韻"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.pearl_note.reserve_20261019_1",
+            "brandId": "competitor.pearl_note",
+            "name": "琥珀の封蝋",
+            "cepId": "cep.suitable_gift",
+            "subCepId": "cep.celebration_memory",
+            "shapeId": "filled",
+            "flavorId": "caramel",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 380
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.pearl_note.reserve_20261019_2",
+            "brandId": "competitor.pearl_note",
+            "name": "涼白のひと筆",
+            "cepId": "cep.after_meal_chilled_treat",
+            "subCepId": "cep.better_today",
+            "shapeId": "mini",
+            "flavorId": "cheese",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 340
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.pearl_note.reserve_20261019_3",
+            "brandId": "competitor.pearl_note",
+            "name": "冬の抹茶便り",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.end_of_day_selfcare",
+            "shapeId": "ring",
+            "flavorId": "matcha",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 380
+          },
+          "seasons": [
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "shell",
+      "logoFrameId": "square",
+      "logoLetteringId": "classic",
+      "reading": "パールノート",
+      "positioning": "小さな手土産を、静かに上品に。"
+    },
+    {
+      "id": "competitor.asa_nami",
+      "name": "ASA NAMI",
+      "size": "small",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.everyday",
+        "brand_image.familiar",
+        "brand_image.affordable"
+      ],
+      "backgroundColor": 4294957191,
+      "textColor": 4280761193,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.morning_current_bite",
+            "subCepId": "cep.within_shell_budget",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 90,
+            "id": "competitor.asa_nami.1",
+            "brandId": "competitor.asa_nami",
+            "name": "朝の米粉リング"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.morning_current_bite",
+            "subCepId": "cep.long_current_energy",
+            "shapeId": "twist",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120,
+            "id": "competitor.asa_nami.2",
+            "brandId": "competitor.asa_nami",
+            "name": "朝風コーン"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.asa_nami.reserve_20261019_1",
+            "brandId": "competitor.asa_nami",
+            "name": "朝凪レモン",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.morning_current_bite",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.asa_nami.reserve_20261019_2",
+            "brandId": "competitor.asa_nami",
+            "name": "朝のぽかぽかココア",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.morning_current_bite",
+            "shapeId": "ring",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.asa_nami.reserve_20261019_3",
+            "brandId": "competitor.asa_nami",
+            "name": "出がけのひとくち",
+            "cepId": "cep.current_friendly_carry",
+            "subCepId": "cep.within_shell_budget",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 90
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "wave",
+      "logoFrameId": "rounded",
+      "logoLetteringId": "soft",
+      "reading": "アサナミ",
+      "positioning": "街へ出る前の朝を、短い品ぞろえで支える。"
+    },
+    {
+      "id": "competitor.hikari_mini",
+      "name": "HIKARI MINI",
+      "size": "small",
+      "premium": false,
+      "cities": [
+        "city.luminara_reef"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.cute",
+        "brand_image.playful",
+        "brand_image.friendly"
+      ],
+      "backgroundColor": 4292406941,
+      "textColor": 4280761193,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.tiny_cute_treat",
+            "subCepId": "cep.small_after_meal",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "icing",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "yellow",
+            "chocolateColorId": "none",
+            "icingColorId": "pink",
+            "price": 100,
+            "id": "competitor.hikari_mini.1",
+            "brandId": "competitor.hikari_mini",
+            "name": "桃いろこつぶ"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.photo_memory",
+            "subCepId": "cep.child_achievement",
+            "shapeId": "light_fragment",
+            "flavorId": "citrus",
+            "temperatureId": "room",
+            "textureId": "crispy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating",
+              "sprinkles"
+            ],
+            "sprinkleColorId": "pink",
+            "chocolateColorId": "yellow",
+            "icingColorId": "none",
+            "price": 150,
+            "id": "competitor.hikari_mini.2",
+            "brandId": "competitor.hikari_mini",
+            "name": "ちいさなひかり"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.hikari_mini.reserve_20261019_1",
+            "brandId": "competitor.hikari_mini",
+            "name": "きらりココアのかけら",
+            "cepId": "cep.child_achievement",
+            "subCepId": "cep.tiny_cute_treat",
+            "shapeId": "light_fragment",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sprinkles"
+            ],
+            "sprinkleColorId": "rainbow",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.hikari_mini.reserve_20261019_2",
+            "brandId": "competitor.hikari_mini",
+            "name": "ひんやりベリーの粒",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.young_cepi_delight",
+            "shapeId": "mini",
+            "flavorId": "berry",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "fruit"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.hikari_mini.reserve_20261019_3",
+            "brandId": "competitor.hikari_mini",
+            "name": "なかよしチーズの粒",
+            "cepId": "cep.family_and_friends_share",
+            "subCepId": "cep.choose_together",
+            "shapeId": "mini",
+            "flavorId": "cheese",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "light",
+      "logoFrameId": "capsule",
+      "logoLetteringId": "soft",
+      "reading": "ヒカリミニ",
+      "positioning": "小さくかわいい一口と、ひかりのかけら。"
+    },
+    {
+      "id": "competitor.port_loop",
+      "name": "PORT LOOP",
+      "size": "small",
+      "premium": false,
+      "cities": [
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.nostalgic",
+        "brand_image.familiar",
+        "brand_image.consistent"
+      ],
+      "backgroundColor": 4280761193,
+      "textColor": 4294967295,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.standard_product_choice",
+            "subCepId": "cep.consistent_quality",
+            "shapeId": "ring",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 90,
+            "id": "competitor.port_loop.1",
+            "brandId": "competitor.port_loop",
+            "name": "港のシュガー輪"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.consistent_quality",
+            "subCepId": "cep.cold_current_comfort",
+            "shapeId": "twist",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110,
+            "id": "competitor.port_loop.2",
+            "brandId": "competitor.port_loop",
+            "name": "いつものココア"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.nostalgic_flavor_comfort",
+            "subCepId": "cep.standard_product_choice",
+            "shapeId": "light_fragment",
+            "flavorId": "plain",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 100,
+            "id": "competitor.port_loop.3",
+            "brandId": "competitor.port_loop",
+            "name": "港のシュガースター"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.port_loop.reserve_20261019_1",
+            "brandId": "competitor.port_loop",
+            "name": "港のあったかコーン",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.return_route_hunger",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.port_loop.reserve_20261019_2",
+            "brandId": "competitor.port_loop",
+            "name": "ひやし塩輪",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.consistent_quality",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.port_loop.reserve_20261019_3",
+            "brandId": "competitor.port_loop",
+            "name": "なつかしキャラメル輪",
+            "cepId": "cep.nostalgic_flavor_comfort",
+            "subCepId": "cep.between_tasks_break",
+            "shapeId": "ring",
+            "flavorId": "caramel",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "sugar"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "anchor",
+      "logoFrameId": "rounded",
+      "logoLetteringId": "classic",
+      "reading": "ポートループ",
+      "positioning": "港でなじみのある、飾りすぎない二つの定番。"
+    },
+    {
+      "id": "competitor.kelp_co",
+      "name": "KELP & CO",
+      "size": "small",
+      "premium": false,
+      "cities": [
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.natural",
+        "brand_image.ingredient_conscious",
+        "brand_image.gentle"
+      ],
+      "backgroundColor": 4281822043,
+      "textColor": 4294967295,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.natural_flavor",
+            "subCepId": "cep.gentle_sweetness",
+            "shapeId": "ring",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "seaweed",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140,
+            "id": "competitor.kelp_co.1",
+            "brandId": "competitor.kelp_co",
+            "name": "海藻しお輪"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.small_after_meal",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "mini",
+            "flavorId": "matcha",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "seaweed",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120,
+            "id": "competitor.kelp_co.2",
+            "brandId": "competitor.kelp_co",
+            "name": "緑のこつぶ"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.ingredient_origin",
+            "subCepId": "cep.carefully_made_for_family",
+            "shapeId": "light_fragment",
+            "flavorId": "sea_salt",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "seaweed",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150,
+            "id": "competitor.kelp_co.3",
+            "brandId": "competitor.kelp_co",
+            "name": "海藻しおスター"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.kelp_co.reserve_20261019_1",
+            "brandId": "competitor.kelp_co",
+            "name": "海藻コーンのぬくもり",
+            "cepId": "cep.cold_current_comfort",
+            "subCepId": "cep.nutritious_food",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "seaweed",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 160
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.kelp_co.reserve_20261019_2",
+            "brandId": "competitor.kelp_co",
+            "name": "海風しおシトラス",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.natural_flavor",
+            "shapeId": "ring",
+            "flavorId": "citrus",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "seaweed",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 150
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.kelp_co.reserve_20261019_3",
+            "brandId": "competitor.kelp_co",
+            "name": "海藻のもち小輪",
+            "cepId": "cep.enjoy_without_overeating",
+            "subCepId": "cep.ingredient_origin",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "seaweed",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "kelp",
+      "logoFrameId": "capsule",
+      "logoLetteringId": "bold",
+      "reading": "ケルプアンドコー",
+      "positioning": "Mareaの海藻をイメージする、自然な味の小さな店。"
+    },
+    {
+      "id": "competitor.moon_cove",
+      "name": "MOON COVE",
+      "size": "small",
+      "premium": true,
+      "cities": [
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.premium",
+        "brand_image.special",
+        "brand_image.comforting"
+      ],
+      "backgroundColor": 4279511119,
+      "textColor": 4292465137,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.indulgent_richness",
+            "subCepId": "cep.rich_flavor",
+            "shapeId": "filled",
+            "flavorId": "chocolate",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "brown",
+            "icingColorId": "none",
+            "price": 460,
+            "id": "competitor.moon_cove.1",
+            "brandId": "competitor.moon_cove",
+            "name": "夜のダブルショコラ"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.end_of_day_selfcare",
+            "subCepId": "cep.earned_reward",
+            "shapeId": "twist",
+            "flavorId": "caramel",
+            "temperatureId": "hot",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "chocolate_coating",
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "white",
+            "icingColorId": "none",
+            "price": 420,
+            "id": "competitor.moon_cove.2",
+            "brandId": "competitor.moon_cove",
+            "name": "月夜キャラメル"
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.moon_cove.reserve_20261019_1",
+            "brandId": "competitor.moon_cove",
+            "name": "月影の抹茶ショコラ",
+            "cepId": "cep.end_of_day_selfcare",
+            "subCepId": "cep.better_today",
+            "shapeId": "filled",
+            "flavorId": "matcha",
+            "temperatureId": "hot",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "chocolate_coating"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "brown",
+            "icingColorId": "none",
+            "price": 440
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.moon_cove.reserve_20261019_2",
+            "brandId": "competitor.moon_cove",
+            "name": "涼月の白い余韻",
+            "cepId": "cep.after_meal_chilled_treat",
+            "subCepId": "cep.indulgent_richness",
+            "shapeId": "filled",
+            "flavorId": "cheese",
+            "temperatureId": "iced",
+            "textureId": "jiggly",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 460
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.moon_cove.reserve_20261019_3",
+            "brandId": "competitor.moon_cove",
+            "name": "湾の夜の贈りもの",
+            "cepId": "cep.suitable_gift",
+            "subCepId": "cep.celebration_memory",
+            "shapeId": "ring",
+            "flavorId": "caramel",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "wheat",
+            "toppingIds": [
+              "nuts"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 440
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "moon",
+      "logoFrameId": "beveled",
+      "logoLetteringId": "classic",
+      "reading": "ムーンコーヴ",
+      "positioning": "湾の夜に、自分を甘やかす濃い味。"
+    },
+    {
+      "id": "competitor.swim_snack",
+      "name": "SWIM SNACK",
+      "size": "small",
+      "premium": false,
+      "cities": [
+        "city.marea_cove"
+      ],
+      "immuneToWithdrawal": false,
+      "imageIds": [
+        "brand_image.light",
+        "brand_image.everyday",
+        "brand_image.balanced"
+      ],
+      "backgroundColor": 4282930587,
+      "textColor": 4294967295,
+      "products": [
+        {
+          "donut": {
+            "cepId": "cep.light_after_swim",
+            "subCepId": "cep.current_friendly_carry",
+            "shapeId": "twist",
+            "flavorId": "citrus",
+            "temperatureId": "room",
+            "textureId": "fluffy",
+            "ingredientId": "okara",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120,
+            "id": "competitor.swim_snack.1",
+            "brandId": "competitor.swim_snack",
+            "name": "スイムシトラス"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "cepId": "cep.current_change_reset",
+            "subCepId": "cep.clean_to_eat",
+            "shapeId": "mini",
+            "flavorId": "cheese",
+            "temperatureId": "room",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [
+              "coarse_salt"
+            ],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 130,
+            "id": "competitor.swim_snack.2",
+            "brandId": "competitor.swim_snack",
+            "name": "潮まちチーズ"
+          },
+          "seasons": [
+            "cool",
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.swim_snack.reserve_20261019_1",
+            "brandId": "competitor.swim_snack",
+            "name": "泳ぎあとコーン輪",
+            "cepId": "cep.long_current_energy",
+            "subCepId": "cep.light_after_swim",
+            "shapeId": "ring",
+            "flavorId": "corn_soup",
+            "temperatureId": "hot",
+            "textureId": "fluffy",
+            "ingredientId": "wheat",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 140
+          },
+          "seasons": [
+            "cool"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.swim_snack.reserve_20261019_2",
+            "brandId": "competitor.swim_snack",
+            "name": "ひと泳ぎクールしお",
+            "cepId": "cep.warm_water_refresh",
+            "subCepId": "cep.light_after_swim",
+            "shapeId": "mini",
+            "flavorId": "sea_salt",
+            "temperatureId": "iced",
+            "textureId": "soft",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 120
+          },
+          "seasons": [
+            "warm"
+          ]
+        },
+        {
+          "donut": {
+            "id": "competitor.swim_snack.reserve_20261019_3",
+            "brandId": "competitor.swim_snack",
+            "name": "ひとくち潮路プレーン",
+            "cepId": "cep.clean_to_eat",
+            "subCepId": "cep.current_friendly_carry",
+            "shapeId": "mini",
+            "flavorId": "plain",
+            "temperatureId": "room",
+            "textureId": "chewy",
+            "ingredientId": "rice_flour",
+            "toppingIds": [],
+            "sprinkleColorId": "none",
+            "chocolateColorId": "none",
+            "icingColorId": "none",
+            "price": 110
+          },
+          "seasons": [
+            "warm",
+            "cool"
+          ]
+        }
+      ],
+      "logoMotifId": "fish",
+      "logoFrameId": "square",
+      "logoLetteringId": "bold",
+      "reading": "スイムスナック",
+      "positioning": "泳ぎや移動の合間に、飾らず手軽に。"
+    }
+  ]
+}

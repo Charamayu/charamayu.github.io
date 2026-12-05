@@ -1,0 +1,991 @@
+{
+  "cepCatalogVersion": "confirmed_50_2026_10_10",
+  "brandImageCatalogVersion": "confirmed_40_2026_10_11",
+  "brandImageCepLinksStatus": "recommended_fit_1_15_or_1_05",
+  "brandImageCepLinksSource": "docs/brand-image-cep-multipliers.json",
+  "brandImages": [
+    {
+      "id": "brand_image.trustworthy",
+      "category": "信頼・品質",
+      "label": "信頼できる",
+      "linkedCepIds": [
+        "C25",
+        "C27",
+        "C38",
+        "C41",
+        "C42",
+        "C44",
+        "C45",
+        "C46",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.high_quality",
+      "category": "信頼・品質",
+      "label": "品質が高い",
+      "linkedCepIds": [
+        "C11",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C41",
+        "C44",
+        "C46",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.carefully_made",
+      "category": "信頼・品質",
+      "label": "丁寧に作られている",
+      "linkedCepIds": [
+        "C11",
+        "C25",
+        "C27",
+        "C41",
+        "C43",
+        "C44",
+        "C46",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.safe_for_family",
+      "category": "信頼・品質",
+      "label": "家族にも安心",
+      "linkedCepIds": [
+        "C13",
+        "C17",
+        "C38",
+        "C41",
+        "C42",
+        "C43",
+        "C44",
+        "C46",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.consistent",
+      "category": "信頼・品質",
+      "label": "いつも安定している",
+      "linkedCepIds": [
+        "C18",
+        "C23",
+        "C41",
+        "C45",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.honest",
+      "category": "信頼・品質",
+      "label": "誠実な",
+      "linkedCepIds": [
+        "C25",
+        "C41",
+        "C44",
+        "C45",
+        "C46",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.cute",
+      "category": "かわいさ・親しみ",
+      "label": "かわいい",
+      "linkedCepIds": [
+        "C24",
+        "C31",
+        "C32",
+        "C34",
+        "C37",
+        "C39",
+        "C41",
+        "C42",
+        "C43"
+      ]
+    },
+    {
+      "id": "brand_image.friendly",
+      "category": "かわいさ・親しみ",
+      "label": "親しみやすい",
+      "linkedCepIds": [
+        "C18",
+        "C20",
+        "C23",
+        "C37",
+        "C38",
+        "C39",
+        "C40",
+        "C41",
+        "C42",
+        "C43",
+        "C45"
+      ]
+    },
+    {
+      "id": "brand_image.warmhearted",
+      "category": "かわいさ・親しみ",
+      "label": "あたたかい",
+      "linkedCepIds": [
+        "C06",
+        "C18",
+        "C20",
+        "C23",
+        "C24",
+        "C26",
+        "C38",
+        "C41",
+        "C42",
+        "C43",
+        "C44"
+      ]
+    },
+    {
+      "id": "brand_image.playful",
+      "category": "かわいさ・親しみ",
+      "label": "遊び心がある",
+      "linkedCepIds": [
+        "C08",
+        "C21",
+        "C22",
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C34",
+        "C36",
+        "C37",
+        "C39",
+        "C40",
+        "C42"
+      ]
+    },
+    {
+      "id": "brand_image.gentle",
+      "category": "かわいさ・親しみ",
+      "label": "やさしい",
+      "linkedCepIds": [
+        "C06",
+        "C12",
+        "C13",
+        "C18",
+        "C20",
+        "C23",
+        "C38",
+        "C41",
+        "C42",
+        "C43",
+        "C44"
+      ]
+    },
+    {
+      "id": "brand_image.fun",
+      "category": "楽しさ・発見",
+      "label": "楽しい",
+      "linkedCepIds": [
+        "C04",
+        "C08",
+        "C21",
+        "C22",
+        "C24",
+        "C26",
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C37",
+        "C38",
+        "C39",
+        "C40",
+        "C41",
+        "C42",
+        "C43"
+      ]
+    },
+    {
+      "id": "brand_image.surprising",
+      "category": "楽しさ・発見",
+      "label": "驚きがある",
+      "linkedCepIds": [
+        "C08",
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C37",
+        "C39"
+      ]
+    },
+    {
+      "id": "brand_image.creative",
+      "category": "楽しさ・発見",
+      "label": "創造的",
+      "linkedCepIds": [
+        "C08",
+        "C22",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C34",
+        "C35",
+        "C36",
+        "C39",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.trendy",
+      "category": "楽しさ・発見",
+      "label": "流行感がある/今っぽい",
+      "linkedCepIds": [
+        "C28",
+        "C29",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C39",
+        "C40",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.colorful",
+      "category": "楽しさ・発見",
+      "label": "カラフル",
+      "linkedCepIds": [
+        "C31",
+        "C32",
+        "C34",
+        "C36",
+        "C37",
+        "C39",
+        "C41",
+        "C42"
+      ]
+    },
+    {
+      "id": "brand_image.premium",
+      "category": "上質・洗練",
+      "label": "高級感がある",
+      "linkedCepIds": [
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C35",
+        "C41",
+        "C43",
+        "C46"
+      ]
+    },
+    {
+      "id": "brand_image.refined",
+      "category": "上質・洗練",
+      "label": "上品",
+      "linkedCepIds": [
+        "C25",
+        "C27",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.gift_worthy",
+      "category": "上質・洗練",
+      "label": "贈り物にふさわしい",
+      "linkedCepIds": [
+        "C25",
+        "C27",
+        "C38",
+        "C41",
+        "C42",
+        "C43",
+        "C44",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.special",
+      "category": "上質・洗練",
+      "label": "特別感がある",
+      "linkedCepIds": [
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C29",
+        "C30",
+        "C32",
+        "C35",
+        "C39",
+        "C41",
+        "C43"
+      ]
+    },
+    {
+      "id": "brand_image.polished",
+      "category": "上質・洗練",
+      "label": "洗練されている",
+      "linkedCepIds": [
+        "C25",
+        "C27",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.comforting",
+      "category": "安心・日常",
+      "label": "ほっとする/リラックスする",
+      "linkedCepIds": [
+        "C05",
+        "C06",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C23",
+        "C24",
+        "C26",
+        "C38",
+        "C45"
+      ]
+    },
+    {
+      "id": "brand_image.familiar",
+      "category": "安心・日常",
+      "label": "なじみがある",
+      "linkedCepIds": [
+        "C02",
+        "C05",
+        "C18",
+        "C23",
+        "C40",
+        "C45",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.everyday",
+      "category": "安心・日常",
+      "label": "日常に寄り添う",
+      "linkedCepIds": [
+        "C01",
+        "C02",
+        "C05",
+        "C06",
+        "C13",
+        "C14",
+        "C18",
+        "C20",
+        "C38",
+        "C45",
+        "C47"
+      ]
+    },
+    {
+      "id": "brand_image.nostalgic",
+      "category": "安心・日常",
+      "label": "懐かしい",
+      "linkedCepIds": [
+        "C18",
+        "C20",
+        "C23",
+        "C45"
+      ]
+    },
+    {
+      "id": "brand_image.light",
+      "category": "健康・自然",
+      "label": "軽やか／すっきりしている",
+      "linkedCepIds": [
+        "C01",
+        "C05",
+        "C07",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C19"
+      ]
+    },
+    {
+      "id": "brand_image.natural",
+      "category": "健康・自然",
+      "label": "自然な",
+      "linkedCepIds": [
+        "C11",
+        "C13",
+        "C41",
+        "C46"
+      ]
+    },
+    {
+      "id": "brand_image.balanced",
+      "category": "健康・自然",
+      "label": "バランスがよい",
+      "linkedCepIds": [
+        "C01",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C17"
+      ]
+    },
+    {
+      "id": "brand_image.ingredient_conscious",
+      "category": "健康・自然",
+      "label": "素材に気を配っている",
+      "linkedCepIds": [
+        "C11",
+        "C13",
+        "C16",
+        "C17",
+        "C25",
+        "C41",
+        "C44",
+        "C46"
+      ]
+    },
+    {
+      "id": "brand_image.modern_wellness",
+      "category": "健康・自然",
+      "label": "健康的",
+      "linkedCepIds": [
+        "C01",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C44"
+      ]
+    },
+    {
+      "id": "brand_image.popular",
+      "category": "交流・人気",
+      "label": "人気/話題",
+      "linkedCepIds": [
+        "C24",
+        "C28",
+        "C29",
+        "C35",
+        "C37",
+        "C39",
+        "C40",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.affordable",
+      "category": "価格・手ごろさ",
+      "label": "手ごろ",
+      "linkedCepIds": [
+        "C01",
+        "C02",
+        "C05",
+        "C14",
+        "C38",
+        "C50"
+      ]
+    },
+    {
+      "id": "brand_image.stylish",
+      "category": "個性・暮らし",
+      "label": "おしゃれ／デザイン性が高い",
+      "linkedCepIds": [
+        "C25",
+        "C27",
+        "C29",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C39",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.urban",
+      "category": "個性・暮らし",
+      "label": "都会的",
+      "linkedCepIds": [
+        "C19",
+        "C33",
+        "C34",
+        "C35",
+        "C36"
+      ]
+    },
+    {
+      "id": "brand_image.self_expressive",
+      "category": "個性・暮らし",
+      "label": "自分らしさを表せる",
+      "linkedCepIds": [
+        "C08",
+        "C22",
+        "C29",
+        "C34",
+        "C36"
+      ]
+    },
+    {
+      "id": "brand_image.youthful",
+      "category": "個性・暮らし",
+      "label": "若々しい",
+      "linkedCepIds": [
+        "C08",
+        "C19",
+        "C21",
+        "C22",
+        "C28",
+        "C29",
+        "C30",
+        "C34",
+        "C37"
+      ]
+    },
+    {
+      "id": "brand_image.satisfying_and_tempting",
+      "category": "感情・自己表現",
+      "label": "心を満たす／誘惑的",
+      "linkedCepIds": [
+        "C04",
+        "C05",
+        "C08",
+        "C09",
+        "C10",
+        "C14",
+        "C20",
+        "C21",
+        "C23",
+        "C24",
+        "C26"
+      ]
+    },
+    {
+      "id": "brand_image.distinctive",
+      "category": "感情・自己表現",
+      "label": "個性的／独自性がある",
+      "linkedCepIds": [
+        "C08",
+        "C22",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C34",
+        "C35",
+        "C36",
+        "C39"
+      ]
+    },
+    {
+      "id": "brand_image.aspirational",
+      "category": "感情・自己表現",
+      "label": "憧れがある／ステータスを感じる",
+      "linkedCepIds": [
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C29",
+        "C33",
+        "C34",
+        "C35",
+        "C41"
+      ]
+    },
+    {
+      "id": "brand_image.free_and_adventurous",
+      "category": "感情・自己表現",
+      "label": "自由で冒険的",
+      "linkedCepIds": [
+        "C08",
+        "C19",
+        "C21",
+        "C22",
+        "C28",
+        "C29",
+        "C30",
+        "C34",
+        "C36",
+        "C39"
+      ]
+    }
+  ],
+  "ceps": [
+    {
+      "code": "C01",
+      "id": "cep.morning_current_bite",
+      "label": "朝の水流に乗る前に軽く食べたい",
+      "category": "空腹・食べるタイミング",
+      "backCepIds": []
+    },
+    {
+      "code": "C02",
+      "id": "cep.return_route_hunger",
+      "label": "店や学び場からの帰りに小腹がすいた",
+      "category": "空腹・食べるタイミング",
+      "backCepIds": []
+    },
+    {
+      "code": "C03",
+      "id": "cep.long_current_energy",
+      "label": "長い潮流移動の途中で力を補いたい",
+      "category": "空腹・食べるタイミング",
+      "backCepIds": []
+    },
+    {
+      "code": "C04",
+      "id": "cep.after_exploration_treat",
+      "label": "探索の帰りに甘いものが欲しい",
+      "category": "空腹・食べるタイミング",
+      "backCepIds": []
+    },
+    {
+      "code": "C05",
+      "id": "cep.after_meal_chilled_treat",
+      "label": "食後のデザートに食べたい",
+      "category": "空腹・食べるタイミング",
+      "backCepIds": []
+    },
+    {
+      "code": "C06",
+      "id": "cep.cold_current_comfort",
+      "label": "温かいドーナツでほっとしたい",
+      "category": "味・温度・食感",
+      "backCepIds": []
+    },
+    {
+      "code": "C07",
+      "id": "cep.warm_water_refresh",
+      "label": "ひんやりした甘さが欲しい",
+      "category": "味・温度・食感",
+      "backCepIds": []
+    },
+    {
+      "code": "C08",
+      "id": "cep.distinctive_texture",
+      "label": "特徴的な食感を楽しみたい",
+      "category": "味・温度・食感",
+      "backCepIds": []
+    },
+    {
+      "code": "C09",
+      "id": "cep.rich_flavor",
+      "label": "濃厚な味を楽しみたい",
+      "category": "味・温度・食感",
+      "backCepIds": []
+    },
+    {
+      "code": "C10",
+      "id": "cep.junky_flavor",
+      "label": "ジャンキーな味を楽しみたい",
+      "category": "味・温度・食感",
+      "backCepIds": []
+    },
+    {
+      "code": "C11",
+      "id": "cep.natural_flavor",
+      "label": "素材の自然な風味を楽しみたい",
+      "category": "味・温度・食感",
+      "backCepIds": []
+    },
+    {
+      "code": "C12",
+      "id": "cep.light_after_swim",
+      "label": "長く泳いだあとでも重くないものが欲しい",
+      "category": "健康・美容・食べ方の調整",
+      "backCepIds": []
+    },
+    {
+      "code": "C13",
+      "id": "cep.gentle_sweetness",
+      "label": "甘さを控えたい気分だ",
+      "category": "健康・美容・食べ方の調整",
+      "backCepIds": []
+    },
+    {
+      "code": "C14",
+      "id": "cep.small_after_meal",
+      "label": "少しだけ食べて満たされたい",
+      "category": "健康・美容・食べ方の調整",
+      "backCepIds": []
+    },
+    {
+      "code": "C15",
+      "id": "cep.enjoy_without_overeating",
+      "label": "食べすぎを気にせず楽しみたい",
+      "category": "健康・美容・食べ方の調整",
+      "backCepIds": []
+    },
+    {
+      "code": "C16",
+      "id": "cep.beauty_motivated_choice",
+      "label": "食べることで美しくなるものを選びたい",
+      "category": "健康・美容・食べ方の調整",
+      "backCepIds": []
+    },
+    {
+      "code": "C17",
+      "id": "cep.nutritious_food",
+      "label": "栄養価が高いものを食べたい",
+      "category": "健康・美容・食べ方の調整",
+      "backCepIds": []
+    },
+    {
+      "code": "C18",
+      "id": "cep.between_tasks_break",
+      "label": "作業の合間にひと息つきたい",
+      "category": "休息・気分転換",
+      "backCepIds": []
+    },
+    {
+      "code": "C19",
+      "id": "cep.current_change_reset",
+      "label": "水流を乗り換える合間に気持ちを切り替えたい",
+      "category": "休息・気分転換",
+      "backCepIds": []
+    },
+    {
+      "code": "C20",
+      "id": "cep.end_of_day_selfcare",
+      "label": "忙しい一日の終わりに自分をいたわりたい",
+      "category": "休息・気分転換",
+      "backCepIds": []
+    },
+    {
+      "code": "C21",
+      "id": "cep.stress_release",
+      "label": "ストレスを発散したい",
+      "category": "休息・気分転換",
+      "backCepIds": []
+    },
+    {
+      "code": "C22",
+      "id": "cep.escape_daily_routine",
+      "label": "いつもの日課から離れて、自由な気持ちになりたい",
+      "category": "休息・気分転換",
+      "backCepIds": []
+    },
+    {
+      "code": "C23",
+      "id": "cep.nostalgic_flavor_comfort",
+      "label": "懐かしい味で、慣れ親しんだ安心感を味わいたい",
+      "category": "休息・気分転換",
+      "backCepIds": []
+    },
+    {
+      "code": "C24",
+      "id": "cep.earned_reward",
+      "label": "頑張った自分にご褒美を買いたい",
+      "category": "ご褒美・特別感",
+      "backCepIds": []
+    },
+    {
+      "code": "C25",
+      "id": "cep.better_today",
+      "label": "今日は少し上質なものを選びたい",
+      "category": "ご褒美・特別感",
+      "backCepIds": []
+    },
+    {
+      "code": "C26",
+      "id": "cep.indulgent_richness",
+      "label": "自分を甘やかしたい",
+      "category": "ご褒美・特別感",
+      "backCepIds": []
+    },
+    {
+      "code": "C27",
+      "id": "cep.celebration_memory",
+      "label": "晴れの日に合うものを選びたい",
+      "category": "ご褒美・特別感",
+      "backCepIds": []
+    },
+    {
+      "code": "C28",
+      "id": "cep.social_flavor_trial",
+      "label": "周りで話題になったり、友だちにすすめられたりした味を試したい",
+      "category": "話題・新しさ・発見",
+      "backCepIds": []
+    },
+    {
+      "code": "C29",
+      "id": "cep.new_or_limited_flavor",
+      "label": "新作や今だけの味を楽しみたい",
+      "category": "話題・新しさ・発見",
+      "backCepIds": []
+    },
+    {
+      "code": "C30",
+      "id": "cep.unfamiliar_flavor",
+      "label": "初めての味に挑戦したい",
+      "category": "話題・新しさ・発見",
+      "backCepIds": []
+    },
+    {
+      "code": "C31",
+      "id": "cep.tiny_cute_treat",
+      "label": "かわいいドーナツを並べて楽しみたい",
+      "category": "かわいさ・装い・自己表現",
+      "backCepIds": []
+    },
+    {
+      "code": "C32",
+      "id": "cep.photo_memory",
+      "label": "かわいさを写真に残して見せたい",
+      "category": "かわいさ・装い・自己表現",
+      "backCepIds": []
+    },
+    {
+      "code": "C33",
+      "id": "cep.city_style",
+      "label": "街の雰囲気に合う洗練されたものを選びたい",
+      "category": "かわいさ・装い・自己表現",
+      "backCepIds": []
+    },
+    {
+      "code": "C34",
+      "id": "cep.personal_color_choice",
+      "label": "自分らしい色や雰囲気のものを選びたい",
+      "category": "かわいさ・装い・自己表現",
+      "backCepIds": []
+    },
+    {
+      "code": "C35",
+      "id": "cep.signal_good_taste",
+      "label": "センスがいいと友だちに思われたい",
+      "category": "かわいさ・装い・自己表現",
+      "backCepIds": []
+    },
+    {
+      "code": "C36",
+      "id": "cep.show_personal_style",
+      "label": "自分らしさを友だちに伝えたい",
+      "category": "かわいさ・装い・自己表現",
+      "backCepIds": []
+    },
+    {
+      "code": "C37",
+      "id": "cep.choose_together",
+      "label": "仲間と一緒に選んで盛り上がりたい",
+      "category": "家族・仲間との共有",
+      "backCepIds": []
+    },
+    {
+      "code": "C38",
+      "id": "cep.family_and_friends_share",
+      "label": "家族や仲間と分けて食べたい",
+      "category": "家族・仲間との共有",
+      "backCepIds": []
+    },
+    {
+      "code": "C39",
+      "id": "cep.conversation_starter",
+      "label": "仲間との会話のきっかけが欲しい",
+      "category": "家族・仲間との共有",
+      "backCepIds": []
+    },
+    {
+      "code": "C40",
+      "id": "cep.shared_experience",
+      "label": "みんなと同じ体験を楽しみたい",
+      "category": "家族・仲間との共有",
+      "backCepIds": []
+    },
+    {
+      "code": "C41",
+      "id": "cep.suitable_gift",
+      "label": "手土産としてふさわしいものを選びたい",
+      "category": "家族・仲間との共有",
+      "backCepIds": []
+    },
+    {
+      "code": "C42",
+      "id": "cep.young_cepi_delight",
+      "label": "幼いCepiが喜ぶものを選びたい",
+      "category": "家族や幼いCepiへの配慮",
+      "backCepIds": []
+    },
+    {
+      "code": "C43",
+      "id": "cep.child_achievement",
+      "label": "幼いCepiの頑張りをねぎらいたい",
+      "category": "家族や幼いCepiへの配慮",
+      "backCepIds": []
+    },
+    {
+      "code": "C44",
+      "id": "cep.carefully_made_for_family",
+      "label": "家族には丁寧に作られたものを選びたい",
+      "category": "家族や幼いCepiへの配慮",
+      "backCepIds": []
+    },
+    {
+      "code": "C45",
+      "id": "cep.standard_product_choice",
+      "label": "迷わず、なじみのあるものを選びたい",
+      "category": "なじみ・品質への安心",
+      "backCepIds": []
+    },
+    {
+      "code": "C46",
+      "id": "cep.ingredient_origin",
+      "label": "素材の産地を確かめて買いたい",
+      "category": "なじみ・品質への安心",
+      "backCepIds": []
+    },
+    {
+      "code": "C47",
+      "id": "cep.consistent_quality",
+      "label": "失敗せず、いつものおいしさを楽しみたい",
+      "category": "なじみ・品質への安心",
+      "backCepIds": []
+    },
+    {
+      "code": "C48",
+      "id": "cep.current_friendly_carry",
+      "label": "潮流で運びやすいものが欲しい",
+      "category": "持ち運び・食べやすさ・予算",
+      "backCepIds": []
+    },
+    {
+      "code": "C49",
+      "id": "cep.clean_to_eat",
+      "label": "手や触手を汚さず食べたい",
+      "category": "持ち運び・食べやすさ・予算",
+      "backCepIds": []
+    },
+    {
+      "code": "C50",
+      "id": "cep.within_shell_budget",
+      "label": "手持ちのシェルで無理なく買いたい",
+      "category": "持ち運び・食べやすさ・予算",
+      "backCepIds": []
+    }
+  ]
+}

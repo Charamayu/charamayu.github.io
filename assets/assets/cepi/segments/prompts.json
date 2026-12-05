@@ -1,0 +1,42 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "references": [
+    "app/assets/Map/cepi_current/adult_blue_float_right.webp",
+    "app/assets/cepi/expressions_set2/niko_star_transparent.png"
+  ],
+  "prompts": [
+    {
+      "asset": "segment_01_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: A reassuring familiar routine: hugging a small cream donut close, calm gentle smile, one tiny house symbol beside it."
+    },
+    {
+      "asset": "segment_02_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: Careful value seeker: holding a small coin purse with one golden shell coin, satisfied thoughtful smile."
+    },
+    {
+      "asset": "segment_03_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: Curious novelty lover: delighted wide eyes, holding a tiny sparkling new donut with two golden twinkles."
+    },
+    {
+      "asset": "segment_04_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: Cute self-expression lover: hugging a pink heart, cheerful smile and one tiny cute ribbon."
+    },
+    {
+      "asset": "segment_05_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: Enjoying together: three of the SAME light BLUE adult Cepi gathered close sharing a donut, all light blue, cheerful friendship."
+    },
+    {
+      "asset": "segment_06_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: Discerning quality lover: holding one small golden award rosette and carefully admiring a donut, pleased thoughtful expression."
+    },
+    {
+      "asset": "segment_07_v1.png",
+      "prompt": "Use case: illustration-story. Create ONE square transparent PNG game UI character icon, not an icon sheet. Reference image 1 is the exact LIGHT BLUE ADULT CEPI identity/color/style; reference 2 reinforces the same line art/body anatomy, NOT its pink body color. Match the actual existing game art faithfully: rounded jellyfish-like scalloped dome body, stubby tentacles, tiny lavender side fins, pink heart stalk on head, black round eyes, pink blush, thick clean black outer outline and white inner rim, soft pastel fill with restrained glossy highlights. All Cepi bodies must be LIGHT SKY BLUE. No water swirl, no setting, no floor, no background, no text, no lettering, no UI frame. Center entire character with modest 6% transparent padding, bold readable silhouette at 48px. Keep original character proportions and kawaii 2D sticker style; do not turn into a person, bear, octopus or 3D render. Segment concept: Health-minded: holding a small green leafy sprig and one tiny apple, relaxed bright smile."
+    }
+  ],
+  "cleanup": {
+    "asset": "segment_03_v1.png",
+    "prompt": "Precise-object-edit: Keep this exact light-blue adult Cepi character, donut, two gold twinkles, colors, thick black outline, face, proportions and composition unchanged. Remove ONLY the diffuse dark gray fuzzy halo / drop shadow outside the black silhouette. The entire area outside the crisp black outline must be fully transparent, with clean antialiased edges, no glow, no gray fringe, no ground shadow. Preserve all interior painting. One transparent PNG."
+  }
+}
